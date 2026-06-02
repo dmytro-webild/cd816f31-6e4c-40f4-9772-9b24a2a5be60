@@ -119,13 +119,17 @@ export default function LandingPage() {
       useInvertedBackground={false}
       features={[
         {
-          title: "Zelluläre Energie",          description: "Peptide zur Untersuchung mitochondrialer Funktionen und Stoffwechselwege für die Energieoptimierung.",          buttonText: "Mehr Erfahren"},
+          title: "Zelluläre Energie",          description: "Peptide zur Untersuchung mitochondrialer Funktionen und Stoffwechselwege für die Energieoptimierung.",          buttonText: "Mehr Erfahren",          imageSrc: "http://img.b2bpic.net/free-photo/medical-elements-assortment-vaccination-close-up_23-2148613970.jpg",          imageAlt: "Medical elements and vaccine",          titleImageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780443100919-ojbgh1pk.png"
+        },
         {
-          title: "Kognitive Verbesserung",          description: "Forschung zu Peptiden, die neuronale Aktivitäten, Gedächtnis und Lernprozesse modulieren können.",          buttonText: "Mehr Erfahren"},
+          title: "Kognitive Verbesserung",          description: "Forschung zu Peptiden, die neuronale Aktivitäten, Gedächtnis und Lernprozesse modulieren können.",          buttonText: "Mehr Erfahren",          imageSrc: "http://img.b2bpic.net/free-photo/top-view-glasses-abstract-table_23-2149974251.jpg",          imageAlt: "Abstract table with glasses, symbolizing cognitive thought",          titleImageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780443100919-ojbgh1pk.png"
+        },
         {
-          title: "Immunmodulierung",          description: "Peptide zur Untersuchung der Immunantwort und zur Unterstützung der natürlichen Abwehrmechanismen des Körpers.",          buttonText: "Mehr Erfahren"},
+          title: "Immunmodulierung",          description: "Peptide zur Untersuchung der Immunantwort und zur Unterstützung der natürlichen Abwehrmechanismen des Körpers.",          buttonText: "Mehr Erfahren",          imageSrc: "http://img.b2bpic.net/free-photo/coronavirus-vaccination-arrangement-purple_23-2148961566.jpg",          imageAlt: "Coronavirus vaccination arrangement",          titleImageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780443100919-ojbgh1pk.png"
+        },
         {
-          title: "Gewebe-Regeneration",          description: "Studien an Peptiden, die zur Beschleunigung von Reparaturprozessen und zur Förderung der Gewebeerneuerung beitragen.",          buttonText: "Mehr Erfahren"},
+          title: "Gewebe-Regeneration",          description: "Studien an Peptiden, die zur Beschleunigung von Reparaturprozessen und zur Förderung der Gewebeerneuerung beitragen.",          buttonText: "Mehr Erfahren",          imageSrc: "http://img.b2bpic.net/free-photo/close-up-dropper-bottle-with-amber-liquid-bubbles_9975-133715.jpg",          imageAlt: "Dropper bottle with amber liquid, symbolizing regeneration",          titleImageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780443100919-ojbgh1pk.png"
+        },
       ]}
       title="Unsere Forschungsschwerpunkte"
       description="Elite X Peptides konzentriert sich auf die Bereitstellung von Peptiden, die eine breite Palette von Forschungsbereichen unterstützen. Unsere Produkte werden sorgfältig ausgewählt, um die fortschrittlichsten Studien in kritischen biologischen Systemen zu ermöglichen."
