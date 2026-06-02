@@ -76,41 +76,27 @@ export default function LandingPage() {
         {
           text: "Kontaktieren Sie uns",          href: "#contact"},
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/doctor-from-future-concept_23-2151111118.jpg"
-      imageAlt="Luxuriöses Labor-Setup mit Peptidfläschchen"
       mediaAnimation="slide-up"
-      avatars={[
-        {
-          src: "http://img.b2bpic.net/free-photo/doctor-from-future-concept_23-2151111247.jpg",          alt: "Doctor from the future concept"},
-        {
-          src: "http://img.b2bpic.net/free-photo/atypical-researcher-uses-headset-focus-music-experiment-unusual-distinct-approach_482257-133621.jpg",          alt: "Atypical researcher uses headset for focus music during experiment"},
-        {
-          src: "http://img.b2bpic.net/free-photo/laboratory-worker-analyzing-blood-sample-glass_482257-7732.jpg",          alt: "Female scientist portrait, serious, professional"},
-        {
-          src: "http://img.b2bpic.net/free-photo/bearded-black-man-wearing-suit-felt-hat_613910-16012.jpg",          alt: "Male scientist portrait, deep focus, modern lab"},
-        {
-          src: "http://img.b2bpic.net/free-photo/doctor-from-future-concept_23-2151111183.jpg",          alt: "Young, diverse scientist smiling in high-tech setting"},
-      ]}
       avatarText="Mehr als 10.000 erfolgreiche Forschungen"
       marqueeItems={[
         {
-          type: "text-icon",          text: "Höchste Reinheit",          icon: Droplets,
+          type: "text-icon",          text: "Höchste Reinheit",          icon: Droplets
         },
         {
-          type: "text-icon",          text: "Spitzenforschung",          icon: Eye,
+          type: "text-icon",          text: "Spitzenforschung",          icon: Eye
         },
         {
-          type: "text-icon",          text: "Konstante Innovation",          icon: Lightbulb,
+          type: "text-icon",          text: "Konstante Innovation",          icon: Lightbulb
         },
         {
-          type: "text-icon",          text: "Zertifizierte Qualität",          icon: ShieldCheck,
+          type: "text-icon",          text: "Zertifizierte Qualität",          icon: ShieldCheck
         },
         {
-          type: "text-icon",          text: "Wissenschaftliche Exzellenz",          icon: Award,
+          type: "text-icon",          text: "Wissenschaftliche Exzellenz",          icon: Award
         },
         {
-          type: "text-icon",          text: "Globale Partner",          icon: Globe,
-        },
+          type: "text-icon",          text: "Globale Partner",          icon: Globe
+        }
       ]}
     />
   </div>
@@ -133,13 +119,13 @@ export default function LandingPage() {
       useInvertedBackground={false}
       features={[
         {
-          title: "Zelluläre Energie",          description: "Peptide zur Untersuchung mitochondrialer Funktionen und Stoffwechselwege für die Energieoptimierung.",          imageSrc: "http://img.b2bpic.net/free-photo/dark-background-with-purple-circles_1017-3791.jpg",          imageAlt: "Abstrakte Darstellung von zellulärer Energie",          titleImageSrc: "http://img.b2bpic.net/free-photo/cool-background-blank-wallpaper-place-your-concept_1194-641481.jpg",          buttonText: "Mehr Erfahren"},
+          title: "Zelluläre Energie",          description: "Peptide zur Untersuchung mitochondrialer Funktionen und Stoffwechselwege für die Energieoptimierung.",          buttonText: "Mehr Erfahren"},
         {
-          title: "Kognitive Verbesserung",          description: "Forschung zu Peptiden, die neuronale Aktivitäten, Gedächtnis und Lernprozesse modulieren können.",          imageSrc: "http://img.b2bpic.net/free-photo/close-up-idea-concept_23-2148882592.jpg",          imageAlt: "Stilisierte Darstellung des menschlichen Gehirns",          titleImageSrc: "http://img.b2bpic.net/free-vector/laboratory-flask-logo-collection-vector-illustration_384344-1708.jpg",          buttonText: "Mehr Erfahren"},
+          title: "Kognitive Verbesserung",          description: "Forschung zu Peptiden, die neuronale Aktivitäten, Gedächtnis und Lernprozesse modulieren können.",          buttonText: "Mehr Erfahren"},
         {
-          title: "Immunmodulierung",          description: "Peptide zur Untersuchung der Immunantwort und zur Unterstützung der natürlichen Abwehrmechanismen des Körpers.",          imageSrc: "http://img.b2bpic.net/free-photo/abstract-oil-bubbles-with-defocused-background_23-2148227032.jpg",          imageAlt: "Mikroskopische Ansicht von Immunzellen",          titleImageSrc: "http://img.b2bpic.net/free-vector/medical-icons-black-white_1114-179.jpg",          buttonText: "Mehr Erfahren"},
+          title: "Immunmodulierung",          description: "Peptide zur Untersuchung der Immunantwort und zur Unterstützung der natürlichen Abwehrmechanismen des Körpers.",          buttonText: "Mehr Erfahren"},
         {
-          title: "Gewebe-Regeneration",          description: "Studien an Peptiden, die zur Beschleunigung von Reparaturprozessen und zur Förderung der Gewebeerneuerung beitragen.",          imageSrc: "http://img.b2bpic.net/free-photo/abstract-air-bubbles-oil-drops-liquid-blurred-background_23-2148205281.jpg",          imageAlt: "Abstrakte Visualisierung von Zellregeneration",          titleImageSrc: "http://img.b2bpic.net/free-photo/3d-rendering-abstract-black-white-background_23-2150913841.jpg",          buttonText: "Mehr Erfahren"},
+          title: "Gewebe-Regeneration",          description: "Studien an Peptiden, die zur Beschleunigung von Reparaturprozessen und zur Förderung der Gewebeerneuerung beitragen.",          buttonText: "Mehr Erfahren"},
       ]}
       title="Unsere Forschungsschwerpunkte"
       description="Elite X Peptides konzentriert sich auf die Bereitstellung von Peptiden, die eine breite Palette von Forschungsbereichen unterstützen. Unsere Produkte werden sorgfältig ausgewählt, um die fortschrittlichsten Studien in kritischen biologischen Systemen zu ermöglichen."
@@ -226,8 +212,6 @@ export default function LandingPage() {
         {
           id: "step-3",          title: "3. Lieferung erhalten",          content: "Ihre Bestellung wird schnell und diskret versandt. Wir sorgen für eine sichere Zustellung direkt an Ihre Adresse oder zur Abholung in Aachen."},
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/green-check-mark-gold-circle_84443-94487.jpg"
-      imageAlt="Abstrakter Workflow-Prozess"
       mediaAnimation="slide-up"
       mediaPosition="left"
       title="Ihr Bestellprozess"
