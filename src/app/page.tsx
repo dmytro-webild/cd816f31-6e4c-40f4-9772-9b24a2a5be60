@@ -119,16 +119,16 @@ export default function LandingPage() {
       useInvertedBackground={false}
       features={[
         {
-          title: "Zelluläre Energie",          description: "Peptide zur Untersuchung mitochondrialer Funktionen und Stoffwechselwege für die Energieoptimierung.",          buttonText: "Mehr Erfahren",          imageSrc: "http://img.b2bpic.net/free-photo/medical-elements-assortment-vaccination-close-up_23-2148613970.jpg",          imageAlt: "Medical elements and vaccine",          titleImageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780443100919-ojbgh1pk.png"
+          title: "Zelluläre Energie",          description: "Peptide zur Untersuchung mitochondrialer Funktionen und Stoffwechselwege für die Energieoptimierung.",          buttonText: "Mehr Erfahren",          imageSrc: "http://img.b2bpic.net/free-photo/medical-elements-assortment-vaccination-close-up_23-2148613970.jpg?_wi=1",          imageAlt: "Medical elements and vaccine",          titleImageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780443100919-ojbgh1pk.png"
         },
         {
-          title: "Kognitive Verbesserung",          description: "Forschung zu Peptiden, die neuronale Aktivitäten, Gedächtnis und Lernprozesse modulieren können.",          buttonText: "Mehr Erfahren",          imageSrc: "http://img.b2bpic.net/free-photo/top-view-glasses-abstract-table_23-2149974251.jpg",          imageAlt: "Abstract table with glasses, symbolizing cognitive thought",          titleImageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780443100919-ojbgh1pk.png"
+          title: "Kognitive Verbesserung",          description: "Forschung zu Peptiden, die neuronale Aktivitäten, Gedächtnis und Lernprozesse modulieren können.",          buttonText: "Mehr Erfahren",          imageSrc: "http://img.b2bpic.net/free-photo/top-view-glasses-abstract-table_23-2149974251.jpg?_wi=1",          imageAlt: "Abstract table with glasses, symbolizing cognitive thought",          titleImageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780443100919-ojbgh1pk.png"
         },
         {
-          title: "Immunmodulierung",          description: "Peptide zur Untersuchung der Immunantwort und zur Unterstützung der natürlichen Abwehrmechanismen des Körpers.",          buttonText: "Mehr Erfahren",          imageSrc: "http://img.b2bpic.net/free-photo/coronavirus-vaccination-arrangement-purple_23-2148961566.jpg",          imageAlt: "Coronavirus vaccination arrangement",          titleImageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780443100919-ojbgh1pk.png"
+          title: "Immunmodulierung",          description: "Peptide zur Untersuchung der Immunantwort und zur Unterstützung der natürlichen Abwehrmechanismen des Körpers.",          buttonText: "Mehr Erfahren",          imageSrc: "http://img.b2bpic.net/free-photo/coronavirus-vaccination-arrangement-purple_23-2148961566.jpg?_wi=1",          imageAlt: "Coronavirus vaccination arrangement",          titleImageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780443100919-ojbgh1pk.png"
         },
         {
-          title: "Gewebe-Regeneration",          description: "Studien an Peptiden, die zur Beschleunigung von Reparaturprozessen und zur Förderung der Gewebeerneuerung beitragen.",          buttonText: "Mehr Erfahren",          imageSrc: "http://img.b2bpic.net/free-photo/close-up-dropper-bottle-with-amber-liquid-bubbles_9975-133715.jpg",          imageAlt: "Dropper bottle with amber liquid, symbolizing regeneration",          titleImageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780443100919-ojbgh1pk.png"
+          title: "Gewebe-Regeneration",          description: "Studien an Peptiden, die zur Beschleunigung von Reparaturprozessen und zur Förderung der Gewebeerneuerung beitragen.",          buttonText: "Mehr Erfahren",          imageSrc: "http://img.b2bpic.net/free-photo/close-up-dropper-bottle-with-amber-liquid-bubbles_9975-133715.jpg?_wi=1",          imageAlt: "Dropper bottle with amber liquid, symbolizing regeneration",          titleImageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780443100919-ojbgh1pk.png"
         },
       ]}
       title="Unsere Forschungsschwerpunkte"
@@ -170,13 +170,13 @@ export default function LandingPage() {
           reviewCount: "25",          imageSrc: "http://img.b2bpic.net/free-photo/covid-still-life-with-vaccine_23-2149079581.jpg",          imageAlt: "Retatrutide 10mg Fläschchen"},
         {
           id: "retatrutide-14mg",          brand: "Elite X Peptides",          name: "Retatrutide 14mg",          price: "90€",          rating: 5,
-          reviewCount: "18",          imageSrc: "http://img.b2bpic.net/free-photo/top-view-glasses-abstract-table_23-2149974251.jpg",          imageAlt: "Retatrutide 14mg Fläschchen"},
+          reviewCount: "18",          imageSrc: "http://img.b2bpic.net/free-photo/top-view-glasses-abstract-table_23-2149974251.jpg?_wi=2",          imageAlt: "Retatrutide 14mg Fläschchen"},
         {
           id: "retatrutide-15mg",          brand: "Elite X Peptides",          name: "Retatrutide 15mg",          price: "95€",          rating: 5,
           reviewCount: "12",          imageSrc: "http://img.b2bpic.net/free-photo/blank-vaccine-label-injection-glass-bottles-with-colored-liquid_53876-96859.jpg",          imageAlt: "Retatrutide 15mg Fläschchen"},
         {
           id: "ghk-cu-100mg",          brand: "Elite X Peptides",          name: "GHK-Cu 100mg",          price: "60€",          rating: 5,
-          reviewCount: "30",          imageSrc: "http://img.b2bpic.net/free-photo/medical-elements-assortment-vaccination-close-up_23-2148613970.jpg",          imageAlt: "GHK-Cu 100mg Fläschchen"},
+          reviewCount: "30",          imageSrc: "http://img.b2bpic.net/free-photo/medical-elements-assortment-vaccination-close-up_23-2148613970.jpg?_wi=2",          imageAlt: "GHK-Cu 100mg Fläschchen"},
         {
           id: "mt2-10mg",          brand: "Elite X Peptides",          name: "MT2 10mg",          price: "35€",          rating: 5,
           reviewCount: "22",          imageSrc: "http://img.b2bpic.net/free-photo/female-scientist-lab-with-medical-mask_23-2148491974.jpg",          imageAlt: "MT2 10mg Fläschchen"},
@@ -185,10 +185,10 @@ export default function LandingPage() {
           reviewCount: "15",          imageSrc: "http://img.b2bpic.net/free-photo/arrangement-vaccination-elements-covid19_23-2148880526.jpg",          imageAlt: "TB-500 10mg Fläschchen"},
         {
           id: "bpc-157",          brand: "Elite X Peptides",          name: "BPC-157 5mg",          price: "40€",          rating: 5,
-          reviewCount: "19",          imageSrc: "http://img.b2bpic.net/free-photo/close-up-dropper-bottle-with-amber-liquid-bubbles_9975-133715.jpg",          imageAlt: "BPC-157 5mg Fläschchen"},
+          reviewCount: "19",          imageSrc: "http://img.b2bpic.net/free-photo/close-up-dropper-bottle-with-amber-liquid-bubbles_9975-133715.jpg?_wi=2",          imageAlt: "BPC-157 5mg Fläschchen"},
         {
           id: "ipamorelin",          brand: "Elite X Peptides",          name: "Ipamorelin 10mg",          price: "50€",          rating: 5,
-          reviewCount: "10",          imageSrc: "http://img.b2bpic.net/free-photo/coronavirus-vaccination-arrangement-purple_23-2148961566.jpg",          imageAlt: "Ipamorelin 10mg Fläschchen"},
+          reviewCount: "10",          imageSrc: "http://img.b2bpic.net/free-photo/coronavirus-vaccination-arrangement-purple_23-2148961566.jpg?_wi=2",          imageAlt: "Ipamorelin 10mg Fläschchen"},
         {
           id: "cjc-1295",          brand: "Elite X Peptides",          name: "CJC-1295 10mg",          price: "50€",          rating: 5,
           reviewCount: "14",          imageSrc: "http://img.b2bpic.net/free-photo/oriental-spices-small-bottles_23-2147684854.jpg",          imageAlt: "CJC-1295 10mg Fläschchen"},
