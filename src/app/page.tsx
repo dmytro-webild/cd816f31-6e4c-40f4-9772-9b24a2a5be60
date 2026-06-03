@@ -119,7 +119,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       features={[
         {
-          title: "Zelluläre Energie",          description: "Peptide zur Untersuchung mitochondrialer Funktionen und Stoffwechselwege für die Energieoptimierung.",          buttonText: "Mehr Erfahren",          imageSrc: "http://img.b2bpic.net/free-photo/medical-elements-assortment-vaccination-close-up_23-2148613970.jpg?_wi=1",          imageAlt: "Medical elements and vaccine",          titleImageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780443100919-ojbgh1pk.png"
+          title: "Zelluläre Energie",          description: "Peptide zur Untersuchung mitochondrialer Funktionen und Stoffwechselwege für die Energieoptimierung.",          buttonText: "Mehr Erfahren",          imageSrc: "http://img.b2bpic.net/free-photo/medical-elements-assortination-vaccination-close-up_23-2148613970.jpg?_wi=1",          imageAlt: "Medical elements and vaccine",          titleImageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780443100919-ojbgh1pk.png"
         },
         {
           title: "Kognitive Verbesserung",          description: "Forschung zu Peptiden, die neuronale Aktivitäten, Gedächtnis und Lernprozesse modulieren können.",          buttonText: "Mehr Erfahren",          imageSrc: "http://img.b2bpic.net/free-photo/top-view-glasses-abstract-table_23-2149974251.jpg?_wi=1",          imageAlt: "Abstract table with glasses, symbolizing cognitive thought",          titleImageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780443100919-ojbgh1pk.png"
@@ -143,18 +143,14 @@ export default function LandingPage() {
       useInvertedBackground={true}
       metrics={[
         {
-          id: "1",          value: "1.",          title: "Premium Reinheit",          description: "Garantiert höchste Qualität und Reinheit für präzise Forschungsergebnisse.",          imageSrc: "http://img.b2bpic.net/free-photo/crystal-balls-with-blue-background_23-2150439173.jpg",          imageAlt: "Golden glänzendes Peptidfläschchen"},
-        {
-          id: "2",          value: "2.",          title: "Fortschrittliche Forschung",          description: "Ständige Innovation und Entwicklung, um an der Spitze der Peptidwissenschaft zu bleiben.",          imageSrc: "http://img.b2bpic.net/free-photo/set-cosmetic-brushes-shop-window_8353-8403.jpg",          imageAlt: "Wissenschaftliche Forschungsinstrumente"},
-        {
-          id: "3",          value: "3.",          title: "Sicherer & Diskreter Versand",          description: "Ihre Bestellung wird schnell, sicher und vertraulich geliefert.",          imageSrc: "http://img.b2bpic.net/free-photo/elegant-man-testing-new-car_23-2148332968.jpg",          imageAlt: "Sicher verpacktes Paket"},
-        {
-          id: "4",          value: "4.",          title: "Höchste Sicherheit",          description: "Strenge Protokolle zur Gewährleistung der Produktsicherheit und Datenintegrität.",          imageSrc: "http://img.b2bpic.net/free-photo/portrait-technologist-white-protective-uniform-holding-tablet-food-production-factory_342744-1226.jpg",          imageAlt: "Goldschild-Symbol"},
-        {
-          id: "5",          value: "5.",          title: "Abholung in Aachen",          description: "Bequeme und flexible Abholoptionen direkt in unserem Labor in Aachen.",          imageSrc: "http://img.b2bpic.net/free-photo/currency-exchange-gold-coin-currency-money-icon-sign-symbol-business-financial-concept-3d-background-illustration_56104-2008.jpg",          imageAlt: "Goldener Kartenpin über Aachen"},
-      ]}
+          id: "1",          value: "1.",          title: "Premium Reinheit",          description: "Garantiert höchste Qualität und Reinheit für präzise Forschungsergebnisse."},        {
+          id: "2",          value: "2.",          title: "Fortschrittliche Forschung",          description: "Ständige Innovation und Entwicklung, um an der Spitze der Peptidwissenschaft zu bleiben."},        {
+          id: "3",          value: "3.",          title: "Sicherer & Diskreter Versand",          description: "Ihre Bestellung wird schnell, sicher und vertraulich geliefert."},        {
+          id: "4",          value: "4.",          title: "Höchste Sicherheit",          description: "Strenge Protokolle zur Gewährleistung der Produktsicherheit und Datenintegrität."},        {
+          id: "5",          value: "5.",          title: "Abholung in Aachen",          description: "Bequeme und flexible Abholoptionen direkt in unserem Labor in Aachen."}]}
       title="Unsere 5 Qualitäts-Pfeiler"
       description="Bei Elite X Peptides ist Qualität das Fundament unserer Arbeit. Jeder Pfeiler spiegelt unser Engagement für Exzellenz und Kundenzufriedenheit wider."
+      cardClassName="flex flex-col h-full"
     />
   </div>
 
@@ -167,40 +163,41 @@ export default function LandingPage() {
       products={[
         {
           id: "retatrutide-10mg",          brand: "Elite X Peptides",          name: "Retatrutide 10mg",          price: "60€",          rating: 5,
-          reviewCount: "25",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780443100919-ojbgh1pk.png?_wi=1",          imageAlt: "Retatrutide 10mg Fläschchen"},
+          reviewCount: "25",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780444963415-24ibzv02.png",          imageAlt: "Retatrutide 10mg Fläschchen"},
         {
           id: "retatrutide-14mg",          brand: "Elite X Peptides",          name: "Retatrutide 14mg",          price: "90€",          rating: 5,
-          reviewCount: "18",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780443100919-ojbgh1pk.png?_wi=2",          imageAlt: "Retatrutide 14mg Fläschchen"},
+          reviewCount: "18",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780444963415-24ibzv02.png",          imageAlt: "Retatrutide 14mg Fläschchen"},
         {
           id: "retatrutide-15mg",          brand: "Elite X Peptides",          name: "Retatrutide 15mg",          price: "95€",          rating: 5,
-          reviewCount: "12",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780443100919-ojbgh1pk.png?_wi=3",          imageAlt: "Retatrutide 15mg Fläschchen"},
+          reviewCount: "12",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780444963415-24ibzv02.png",          imageAlt: "Retatrutide 15mg Fläschchen"},
         {
           id: "ghk-cu-100mg",          brand: "Elite X Peptides",          name: "GHK-Cu 100mg",          price: "60€",          rating: 5,
-          reviewCount: "30",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780443100919-ojbgh1pk.png?_wi=4",          imageAlt: "GHK-Cu 100mg Fläschchen"},
+          reviewCount: "30",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780444963415-24ibzv02.png",          imageAlt: "GHK-Cu 100mg Fläschchen"},
         {
           id: "mt2-10mg",          brand: "Elite X Peptides",          name: "MT2 10mg",          price: "35€",          rating: 5,
-          reviewCount: "22",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780443100919-ojbgh1pk.png?_wi=5",          imageAlt: "MT2 10mg Fläschchen"},
+          reviewCount: "22",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780444963415-24ibzv02.png",          imageAlt: "MT2 10mg Fläschchen"},
         {
           id: "tb-500",          brand: "Elite X Peptides",          name: "TB-500 10mg",          price: "45€",          rating: 5,
-          reviewCount: "15",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780443100919-ojbgh1pk.png?_wi=6",          imageAlt: "TB-500 10mg Fläschchen"},
+          reviewCount: "15",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780444963415-24ibzv02.png",          imageAlt: "TB-500 10mg Fläschchen"},
         {
           id: "bpc-157",          brand: "Elite X Peptides",          name: "BPC-157 5mg",          price: "40€",          rating: 5,
-          reviewCount: "19",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780443100919-ojbgh1pk.png?_wi=7",          imageAlt: "BPC-157 5mg Fläschchen"},
+          reviewCount: "19",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780444963415-24ibzv02.png",          imageAlt: "BPC-157 5mg Fläschchen"},
         {
           id: "ipamorelin",          brand: "Elite X Peptides",          name: "Ipamorelin 10mg",          price: "50€",          rating: 5,
-          reviewCount: "10",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780443100919-ojbgh1pk.png?_wi=8",          imageAlt: "Ipamorelin 10mg Fläschchen"},
+          reviewCount: "10",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780444963415-24ibzv02.png",          imageAlt: "Ipamorelin 10mg Fläschchen"},
         {
           id: "cjc-1295",          brand: "Elite X Peptides",          name: "CJC-1295 10mg",          price: "50€",          rating: 5,
-          reviewCount: "14",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780443100919-ojbgh1pk.png?_wi=9",          imageAlt: "CJC-1295 10mg Fläschchen"},
+          reviewCount: "14",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780444963415-24ibzv02.png",          imageAlt: "CJC-1295 10mg Fläschchen"},
         {
           id: "bac-wasser",          brand: "Elite X Peptides",          name: "BAC-Wasser 3ml / 10ml",          price: "5€ / 10€",          rating: 5,
-          reviewCount: "8",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780443100919-ojbgh1pk.png?_wi=10",          imageAlt: "BAC-Wasser Fläschchen"},
+          reviewCount: "8",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780444963415-24ibzv02.png",          imageAlt: "BAC-Wasser Fläschchen"},
         {
           id: "spritzen",          brand: "Elite X Peptides",          name: "U40 Insulinspritzen (10 Stück)",          price: "20€",          rating: 5,
-          reviewCount: "7",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780443100919-ojbgh1pk.png?_wi=11",          imageAlt: "U40 Insulinspritzen"},
+          reviewCount: "7",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780444963415-24ibzv02.png",          imageAlt: "U40 Insulinspritzen"},
       ]}
       title="Unsere Preisliste"
       description="Entdecken Sie unser umfassendes Angebot an hochwertigen Forschungspeptiden. Alle Produkte sind mit höchster Reinheit und Potenz für Ihre wissenschaftlichen Projekte verfügbar."
+      imageClassName="object-contain"
     />
   </div>
 
