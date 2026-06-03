@@ -106,7 +106,7 @@ export default function LandingPage() {
       useInvertedBackground={true}
       title="Unsere Geschichte: Reinheit durch Forschung"
       description={[
-        "Elite X Peptides wurde aus einer tiefen Leidenschaft für wissenschaftliche Entdeckungen und dem Streben nach unübertroffener Qualität gegründet. Wir verstehen die kritische Rolle, die hochreine Peptide in wegweisenden Studien spielen, und haben uns verpflichtet, die besten Materialien für die globale Forschungsgemeinschaft bereitzustellen.",        "Unser Team aus erfahrenen Wissenschaftlern und Pharmazeuten arbeitet unermüdlich daran, sicherzustellen, dass jedes Produkt, das unser Labor verlässt, strenge Qualitätsstandards erfüllt. Von der Synthese bis zur Verpackung legen wir Wert auf Präzision, Transparenz und die neueste Technologie, um die Integrität Ihrer Forschung zu gewährleisten."]}
+        "Elite X Peptides wurde aus einer tiefen Leidenschaft für wissenschaftliche Entdeckungen und dem Streben nach unübertroffener Qualität gegründet. Wir verstehen die kritische Rolle, die hochreine Peptide in wegweisenden Studien spielen, und haben uns verpflichtet, die besten Materialien für die globale Forschungsgemeinschaft bereitzustellen.",        "Unser Team aus erfahrenen Wissenschaftlern und Pharmazeuten arbeitet unermüdlich daran, sicherzustellen, dass jedes Produkt, das unser Labor verlässt, strenge Qualitätsstandards erfüllt. Von der Synthese bis zur Verpackung legen wir Wert auf Präzision, Transparenz und die neueste Technologie, um die Integrität Ihrer Forschung zu gewährleisten." ]}
       showBorder={false}
     />
   </div>
@@ -167,37 +167,37 @@ export default function LandingPage() {
       products={[
         {
           id: "retatrutide-10mg",          brand: "Elite X Peptides",          name: "Retatrutide 10mg",          price: "60€",          rating: 5,
-          reviewCount: "25",          imageSrc: "http://img.b2bpic.net/free-photo/covid-still-life-with-vaccine_23-2149079581.jpg",          imageAlt: "Retatrutide 10mg Fläschchen"},
+          reviewCount: "25",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780443100919-ojbgh1pk.png",          imageAlt: "Retatrutide 10mg Fläschchen"},
         {
           id: "retatrutide-14mg",          brand: "Elite X Peptides",          name: "Retatrutide 14mg",          price: "90€",          rating: 5,
-          reviewCount: "18",          imageSrc: "http://img.b2bpic.net/free-photo/top-view-glasses-abstract-table_23-2149974251.jpg?_wi=2",          imageAlt: "Retatrutide 14mg Fläschchen"},
+          reviewCount: "18",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780443100919-ojbgh1pk.png",          imageAlt: "Retatrutide 14mg Fläschchen"},
         {
           id: "retatrutide-15mg",          brand: "Elite X Peptides",          name: "Retatrutide 15mg",          price: "95€",          rating: 5,
-          reviewCount: "12",          imageSrc: "http://img.b2bpic.net/free-photo/blank-vaccine-label-injection-glass-bottles-with-colored-liquid_53876-96859.jpg",          imageAlt: "Retatrutide 15mg Fläschchen"},
+          reviewCount: "12",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780443100919-ojbgh1pk.png",          imageAlt: "Retatrutide 15mg Fläschchen"},
         {
           id: "ghk-cu-100mg",          brand: "Elite X Peptides",          name: "GHK-Cu 100mg",          price: "60€",          rating: 5,
-          reviewCount: "30",          imageSrc: "http://img.b2bpic.net/free-photo/medical-elements-assortment-vaccination-close-up_23-2148613970.jpg?_wi=2",          imageAlt: "GHK-Cu 100mg Fläschchen"},
+          reviewCount: "30",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780443100919-ojbgh1pk.png",          imageAlt: "GHK-Cu 100mg Fläschchen"},
         {
           id: "mt2-10mg",          brand: "Elite X Peptides",          name: "MT2 10mg",          price: "35€",          rating: 5,
-          reviewCount: "22",          imageSrc: "http://img.b2bpic.net/free-photo/female-scientist-lab-with-medical-mask_23-2148491974.jpg",          imageAlt: "MT2 10mg Fläschchen"},
+          reviewCount: "22",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780443100919-ojbgh1pk.png",          imageAlt: "MT2 10mg Fläschchen"},
         {
           id: "tb-500",          brand: "Elite X Peptides",          name: "TB-500 10mg",          price: "45€",          rating: 5,
-          reviewCount: "15",          imageSrc: "http://img.b2bpic.net/free-photo/arrangement-vaccination-elements-covid19_23-2148880526.jpg",          imageAlt: "TB-500 10mg Fläschchen"},
+          reviewCount: "15",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780443100919-ojbgh1pk.png",          imageAlt: "TB-500 10mg Fläschchen"},
         {
           id: "bpc-157",          brand: "Elite X Peptides",          name: "BPC-157 5mg",          price: "40€",          rating: 5,
-          reviewCount: "19",          imageSrc: "http://img.b2bpic.net/free-photo/close-up-dropper-bottle-with-amber-liquid-bubbles_9975-133715.jpg?_wi=2",          imageAlt: "BPC-157 5mg Fläschchen"},
+          reviewCount: "19",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780443100919-ojbgh1pk.png",          imageAlt: "BPC-157 5mg Fläschchen"},
         {
           id: "ipamorelin",          brand: "Elite X Peptides",          name: "Ipamorelin 10mg",          price: "50€",          rating: 5,
-          reviewCount: "10",          imageSrc: "http://img.b2bpic.net/free-photo/coronavirus-vaccination-arrangement-purple_23-2148961566.jpg?_wi=2",          imageAlt: "Ipamorelin 10mg Fläschchen"},
+          reviewCount: "10",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780443100919-ojbgh1pk.png",          imageAlt: "Ipamorelin 10mg Fläschchen"},
         {
           id: "cjc-1295",          brand: "Elite X Peptides",          name: "CJC-1295 10mg",          price: "50€",          rating: 5,
-          reviewCount: "14",          imageSrc: "http://img.b2bpic.net/free-photo/oriental-spices-small-bottles_23-2147684854.jpg",          imageAlt: "CJC-1295 10mg Fläschchen"},
+          reviewCount: "14",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780443100919-ojbgh1pk.png",          imageAlt: "CJC-1295 10mg Fläschchen"},
         {
           id: "bac-wasser",          brand: "Elite X Peptides",          name: "BAC-Wasser 3ml / 10ml",          price: "5€ / 10€",          rating: 5,
-          reviewCount: "8",          imageSrc: "asset://product-bac-wasser",          imageAlt: "BAC-Wasser Fläschchen"},
+          reviewCount: "8",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780443100919-ojbgh1pk.png",          imageAlt: "BAC-Wasser Fläschchen"},
         {
           id: "spritzen",          brand: "Elite X Peptides",          name: "U40 Insulinspritzen (10 Stück)",          price: "20€",          rating: 5,
-          reviewCount: "7",          imageSrc: "http://img.b2bpic.net/free-photo/stop-coronavirus-concept-medical-syringe-symbol-vaccination-red-background_559531-10321.jpg",          imageAlt: "U40 Insulinspritzen"},
+          reviewCount: "7",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EbFh3zNH6aPSuomkbTjxUNczP0/uploaded-1780443100919-ojbgh1pk.png",          imageAlt: "U40 Insulinspritzen"},
       ]}
       title="Unsere Preisliste"
       description="Entdecken Sie unser umfassendes Angebot an hochwertigen Forschungspeptiden. Alle Produkte sind mit höchster Reinheit und Potenz für Ihre wissenschaftlichen Projekte verfügbar."
@@ -229,7 +229,7 @@ export default function LandingPage() {
       useInvertedBackground={true}
       title="Rechtlicher Disclaimer"
       description={[
-        "Die auf dieser Website angebotenen Produkte sind ausschließlich für Forschungszwecke bestimmt und nicht für den menschlichen oder tierischen Verzehr, Diagnostik, Therapie oder andere medizinische Zwecke zugelassen. Elite X Peptides übernimmt keine Verantwortung für den Missbrauch dieser Produkte. Vor der Bestellung müssen alle Kunden bestätigen, dass sie die Produkte nur für die vorgesehenen Forschungszwecke verwenden werden.",        "Alle Informationen auf dieser Website dienen nur zu Bildungszwecken und sollten nicht als medizinische Beratung ausgelegt werden. Es liegt in der Verantwortung des Käufers, alle geltenden Gesetze und Vorschriften bezüglich des Kaufs und der Verwendung dieser Produkte einzuhalten. Elite X Peptides haftet nicht für Schäden, die aus der unsachgemäßen Verwendung der auf dieser Website verkauften Produkte entstehen."]}
+        "Die auf dieser Website angebotenen Produkte sind ausschließlich für Forschungszwecke bestimmt und nicht für den menschlichen oder tierischen Verzehr, Diagnostik, Therapie oder andere medizinische Zwecke zugelassen. Elite X Peptides übernimmt keine Verantwortung für den Missbrauch dieser Produkte. Vor der Bestellung müssen alle Kunden bestätigen, dass sie die Produkte nur für die vorgesehenen Forschungszwecke verwenden werden.",        "Alle Informationen auf dieser Website dienen nur zu Bildungszwecken und sollten nicht als medizinische Beratung ausgelegt werden. Es liegt in der Verantwortung des Käufers, alle geltenden Gesetze und Vorschriften bezüglich des Kaufs und der Verwendung dieser Produkte einzuhalten. Elite X Peptides haftet nicht für Schäden, die aus der unsachgemäßen Verwendung der auf dieser Website verkauften Produkte entstehen." ]}
       showBorder={false}
     />
   </div>
