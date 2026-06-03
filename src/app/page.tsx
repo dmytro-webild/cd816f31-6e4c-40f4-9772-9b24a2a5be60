@@ -143,11 +143,15 @@ export default function LandingPage() {
       useInvertedBackground={true}
       metrics={[
         {
-          id: "1",          value: "1.",          title: "Premium Reinheit",          description: "Garantiert höchste Qualität und Reinheit für präzise Forschungsergebnisse."},        {
-          id: "2",          value: "2.",          title: "Fortschrittliche Forschung",          description: "Ständige Innovation und Entwicklung, um an der Spitze der Peptidwissenschaft zu bleiben."},        {
-          id: "3",          value: "3.",          title: "Sicherer & Diskreter Versand",          description: "Ihre Bestellung wird schnell, sicher und vertraulich geliefert."},        {
-          id: "4",          value: "4.",          title: "Höchste Sicherheit",          description: "Strenge Protokolle zur Gewährleistung der Produktsicherheit und Datenintegrität."},        {
-          id: "5",          value: "5.",          title: "Abholung in Aachen",          description: "Bequeme und flexible Abholoptionen direkt in unserem Labor in Aachen."}]}
+          id: "1",          value: "1.",          title: "Premium Reinheit",          description: "Garantiert höchste Qualität und Reinheit für präzise Forschungsergebnisse.", imageSrc: "http://img.b2bpic.net/free-photo/medical-elements-assortination-vaccination-close-up_23-2148613970.jpg?_wi=1", imageAlt: "Medizinische Elemente und Impfstoff"},
+        {
+          id: "2",          value: "2.",          title: "Fortschrittliche Forschung",          description: "Ständige Innovation und Entwicklung, um an der Spitze der Peptidwissenschaft zu bleiben.", imageSrc: "http://img.b2bpic.net/free-photo/close-up-dropper-bottle-with-amber-liquid-bubbles_9975-133715.jpg?_wi=1", imageAlt: "Pipettenflasche mit Flüssigkeit"},
+        {
+          id: "3",          value: "3.",          title: "Sicherer & Diskreter Versand",          description: "Ihre Bestellung wird schnell, sicher und vertraulich geliefert.", imageSrc: "http://img.b2bpic.net/free-photo/medical-elements-assortination-vaccination-close-up_23-2148613970.jpg?_wi=1", imageAlt: "Medizinische Elemente und Impfstoff"},
+        {
+          id: "4",          value: "4.",          title: "Höchste Sicherheit",          description: "Strenge Protokolle zur Gewährleistung der Produktsicherheit und Datenintegrität.", imageSrc: "http://img.b2bpic.net/free-photo/close-up-dropper-bottle-with-amber-liquid-bubbles_9975-133715.jpg?_wi=1", imageAlt: "Pipettenflasche mit Flüssigkeit"},
+        {
+          id: "5",          value: "5.",          title: "Abholung in Aachen",          description: "Bequeme und flexible Abholoptionen direkt in unserem Labor in Aachen.", imageSrc: "http://img.b2bpic.net/free-photo/medical-elements-assortination-vaccination-close-up_23-2148613970.jpg?_wi=1", imageAlt: "Medizinische Elemente und Impfstoff"}]}
       title="Unsere 5 Qualitäts-Pfeiler"
       description="Bei Elite X Peptides ist Qualität das Fundament unserer Arbeit. Jeder Pfeiler spiegelt unser Engagement für Exzellenz und Kundenzufriedenheit wider."
       cardClassName="flex flex-col h-full"
